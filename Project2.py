@@ -1,7 +1,5 @@
 """
 WORLD FRAUD ENGINE — ALBERTA PRIORITY (ADVANCED TD-STYLE VERSION)
-Author: Ashvi
-
 Features:
 - Alberta city verification
 - Worldwide province + country validation (pycountry)
@@ -18,13 +16,7 @@ Features:
 - Location jump risk (jumping from AB to another region)
 - Behavioural risk (compared to past spending patterns)
 - PIN + identity verification system with escalating responses
-- 5 flagged events = CARD FROZEN
-- Verification failures:
-    - 3 fails → warning, no freeze yet
-    - 5 fails → freeze
-    - 7 fails → block
-- NO REAL DATA — all identity info is fictional placeholders
-"""
+
 
 import pycountry
 import statistics
@@ -544,3 +536,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
